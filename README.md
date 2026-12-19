@@ -105,17 +105,17 @@ The dashboard explores several financial indicators:
 ## Application Preview
 
 - Stock Overview
-![alt text](image.png)
-![alt text](image-1.png)
+![alt text](Results/image.png)
+![alt text](Results/image-1.png)
 
  - Historical Data
- ![alt text](image-2.png)
+ ![alt text](Results/image-2.png)
 
  - Stock Comparison
- ![alt text](image-3.png)
+ ![alt text](Results/image-3.png)
 
  - About 
- ![alt text](image-4.png)
+ ![alt text](Results/image-4.png)
 
 ## API and Data Source
 
