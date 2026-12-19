@@ -35,6 +35,12 @@ Financial-Stock-Market-Data-Analysis-Dashboard/
 ├── analysis.py
 ├── requirements.txt
 ├── README.md
+├── Results/
+│   ├── image.png
+│   ├── image-1.png
+│   ├── image-2.png
+│   ├── image-3.png
+│   └── image-4.png
 └── .gitignore
 ```
 
