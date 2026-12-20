@@ -110,7 +110,7 @@ with tab1:
                     x=charted_df.index,
                     y=charted_df["volume"]/1000000,
                     name = "Trading Volume",
-                    hovertemplate= "Date: %{x}<br>"+ "Volume: %{y:.2f} million shared"+"<extra></extra>"
+                    hovertemplate= "Date: %{x}<br>"+ "Volume: %{y:.2f} million shares"+"<extra></extra>"
                 ),row=2,col=1)
 
         fig.update_layout(
